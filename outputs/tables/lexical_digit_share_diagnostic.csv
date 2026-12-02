@@ -1,0 +1,4 @@
+top_k_by_absolute_coefficient,n_features_with_digit,share_features_with_digit
+20,11,0.55
+100,30,0.3
+200,49,0.245

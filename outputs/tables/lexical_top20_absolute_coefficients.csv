@@ -1,0 +1,21 @@
+feature,ngram_type,coefficient,prediction_direction,absolute_coefficient_rank,rank_within_direction,signed_coefficient_rank
+31 1996,bigram,2.0954654295954778,non-positive return,1,1,1
+destroyed,unigram,-1.9648340329492677,positive return,2,1,50000
+31 2005,bigram,-1.917320341590724,positive return,3,2,49999
+2018 company,bigram,-1.7281250292772152,positive return,4,3,49998
+31 1993,bigram,1.7095389484624002,non-positive return,5,2,2
+oak,unigram,1.6230241584409097,non-positive return,6,3,3
+1993 1992,bigram,1.6068375836139674,non-positive return,7,4,4
+joway,unigram,1.5340424112980915,non-positive return,8,5,5
+31 2019,bigram,1.5311106660584002,non-positive return,9,6,6
+warranty,unigram,-1.4705356248310293,positive return,10,4,49997
+31 2015,bigram,-1.463421414865074,positive return,11,5,49996
+fiscal 2003,bigram,-1.4488053938682468,positive return,12,6,49995
+exploration,unigram,1.4485559400602825,non-positive return,13,7,7
+fas,unigram,1.4404908365892763,non-positive return,14,8,8
+2009,unigram,-1.4355406361527459,positive return,15,7,49994
+apple,unigram,1.4234926390700349,non-positive return,16,9,9
+gps,unigram,1.4154851762562617,non-positive return,17,10,10
+2001 2000,bigram,-1.4060921829228288,positive return,18,8,49993
+30 2001,bigram,-1.400255921665054,positive return,19,9,49992
+increase,unigram,-1.3996074427648166,positive return,20,10,49991

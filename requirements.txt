@@ -1,0 +1,12 @@
+# Python 3.10.18. Versions verified in the environment used for supplementary
+# evaluation and loading the saved TF-IDF pipeline; original run versions
+# are not fully recorded.
+pandas==2.3.3
+numpy==1.26.4
+pyarrow==23.0.1
+scikit-learn==1.7.2
+datasets==3.6.0
+gensim==4.4.0
+joblib==1.5.3
+tqdm==4.67.3
+matplotlib==3.10.8

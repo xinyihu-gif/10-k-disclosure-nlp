@@ -1,0 +1,13 @@
+feature,ngram_type,coefficient,prediction_direction,absolute_coefficient_rank,rank_within_direction,signed_coefficient_rank
+dividends,unigram,-1.1025095970519654,positive return,75,36,49965
+earnings,unigram,-1.0657405240632203,positive return,96,43,49958
+contracts,unigram,-1.0007136480262422,positive return,130,63,49938
+credit facility,bigram,-0.970055168949847,positive return,156,80,49921
+repurchase,unigram,-0.9559987966636398,positive return,166,85,49916
+revenue,unigram,-0.5684879006725221,positive return,994,491,49510
+operating expenses,bigram,0.5608526348939135,non-positive return,1028,519,519
+risks,unigram,0.6643617422935364,non-positive return,619,315,315
+loss,unigram,0.7574577596513731,non-positive return,406,204,204
+going concern,bigram,0.7734510605099529,non-positive return,376,189,189
+decrease,unigram,0.8931731696296261,non-positive return,218,108,108
+net loss,bigram,1.0480118431264516,non-positive return,105,58,58

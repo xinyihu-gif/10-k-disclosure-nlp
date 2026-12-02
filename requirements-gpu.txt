@@ -1,0 +1,7 @@
+# Optional dependencies for script 12 and the GPU notebooks.
+# Original cluster package versions were not recorded; bounds are approximate.
+# Select a PyTorch build appropriate for your CUDA environment.
+-r requirements.txt
+torch
+transformers>=4.41
+accelerate>=0.26

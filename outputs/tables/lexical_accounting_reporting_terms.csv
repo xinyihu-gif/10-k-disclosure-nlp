@@ -1,0 +1,6 @@
+feature,ngram_type,coefficient,prediction_direction,absolute_coefficient_rank,rank_within_direction,signed_coefficient_rank
+noncontrolling,unigram,-1.3705577792124835,positive return,23,12,49989
+lease,unigram,1.1140339806879,non-positive return,72,38,38
+investment securities,bigram,1.0952060574115634,non-positive return,79,42,42
+asc topic,bigram,-0.9983442662926779,positive return,132,65,49936
+gaap,unigram,0.9288183629631441,non-positive return,187,95,95
